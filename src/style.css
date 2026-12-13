@@ -1,0 +1,80 @@
+:root {
+	font:
+		16px / 1.5 system-ui,
+		sans-serif;
+	color: #1c2528;
+	background: #fafaf7;
+}
+main {
+	max-width: 980px;
+	margin: 36px auto;
+	padding: 0 20px;
+}
+header {
+	border-bottom: 3px solid;
+	margin-bottom: 22px;
+}
+h1 {
+	font:
+		600 clamp(54px, 9vw, 100px) / 1 Georgia,
+		serif;
+	letter-spacing: -0.05em;
+	margin: 8px 0;
+}
+h2 {
+	font:
+		600 1.65rem Georgia,
+		serif;
+}
+button,
+input,
+select {
+	font: inherit;
+}
+button {
+	background: #203c67;
+	color: white;
+	border: 0;
+	padding: 8px 14px;
+	cursor: pointer;
+}
+#config:not([hidden]) {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 14px;
+	align-items: end;
+	margin-top: 18px;
+}
+fieldset {
+	border: 1px solid #aeb8bf;
+}
+fieldset label {
+	margin-right: 8px;
+}
+svg {
+	width: 100%;
+	border-block: 1px solid #c5cace;
+	background: repeating-linear-gradient(0deg, #fff, #fff 39px, #eaedf0 40px);
+}
+.lin {
+	color: #2457b0;
+}
+.near {
+	color: #a44917;
+}
+.scroll {
+	overflow: auto;
+}
+table {
+	border-collapse: collapse;
+	font-variant-numeric: tabular-nums;
+}
+td,
+th {
+	padding: 6px 12px;
+	border-bottom: 1px solid #c8d0d2;
+	text-align: right;
+}
+#export {
+	margin-top: 15px;
+}
